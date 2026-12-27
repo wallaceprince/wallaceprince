@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="PayGate: Simulador de gateway de pagamentos em Python, com Pix, cartão, antifraude, webhooks e central de suporte. Não movimenta dinheiro real." font-family="-apple-system,'Segoe UI',Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<style>
+.dot{fill:#3776ab;animation:go 2.4s linear infinite}
+@keyframes go{0%{transform:translateX(0);fill:#3776ab;opacity:0}12%{opacity:1}49%{fill:#3776ab}51%{fill:#e0a800}88%{opacity:1}100%{transform:translateX(120px);fill:#e0a800;opacity:0}}
+.gate{animation:pulse 2.4s ease-in-out infinite;transform-origin:488px 85px}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.luz{animation:luz 7s linear 0s infinite}@keyframes luz{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="598" height="148" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect class="luz" x="1" y="1" width="598" height="148" rx="10" fill="none" stroke="#e0a800" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="10 90"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#24598a">PayGate</text><text x="24" y="66" font-size="15" fill="#1f2328">Simulador de gateway de pagamentos em Python,</text><text x="24" y="86" font-size="15" fill="#1f2328">com Pix, cartão, antifraude, webhooks e central</text><text x="24" y="106" font-size="15" fill="#1f2328">de suporte. Não movimenta dinheiro real.</text>
+<text x="24" y="131" font-size="14" font-weight="600" fill="#3776ab">Ver o projeto →</text><g transform="translate(0 -11)">
+<path d="M428 85H548" stroke="#d1d9e0" stroke-width="2"/><circle class="dot" style="animation-delay:0.0s" cx="428" cy="85" r="4"/><circle class="dot" style="animation-delay:-0.8s" cx="428" cy="85" r="4"/><circle class="dot" style="animation-delay:-1.6s" cx="428" cy="85" r="4"/>
+<rect x="400" y="70" width="42" height="30" rx="5" fill="#f6f8fa" stroke="#3776ab" stroke-width="2"/><path d="M400 80h42" stroke="#3776ab" stroke-width="4"/><path d="M407 92h11" stroke="#59636e" stroke-width="2"/>
+<g class="gate"><path d="M488 59l22 8v18c0 13-9 21-22 27-13-6-22-14-22-27V67z" fill="#f6f8fa" stroke="#e0a800" stroke-width="2.5" stroke-linejoin="round"/><path d="M478 85l7 7 13-14" fill="none" stroke="#e0a800" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="555" cy="85" r="17" fill="#f6f8fa" stroke="#3776ab" stroke-width="2"/><text x="555" y="90" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">R$</text></g>
+</svg>

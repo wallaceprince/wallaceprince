@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="LogFrete: Site de fretes e mudanças com cotação e pedido pelo WhatsApp." font-family="-apple-system,'Segoe UI',Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<style>
+.road{animation:road .9s linear infinite}@keyframes road{to{stroke-dashoffset:26}}
+.wh{animation:spin .9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.tr{animation:bob .45s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-1.5px)}}
+.sp{animation:sp 1.1s linear infinite}@keyframes sp{0%{transform:translateX(12px);opacity:0}40%{opacity:1}100%{transform:translateX(-14px);opacity:0}}
+.luz{animation:luz 7s linear -4.6s infinite}@keyframes luz{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="598" height="148" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect class="luz" x="1" y="1" width="598" height="148" rx="10" fill="none" stroke="#e0a800" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="10 90"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#24598a">LogFrete</text><text x="24" y="66" font-size="15" fill="#1f2328">Site de fretes e mudanças com cotação</text><text x="24" y="86" font-size="15" fill="#1f2328">e pedido pelo WhatsApp.</text>
+<text x="24" y="131" font-size="14" font-weight="600" fill="#3776ab">Ver o projeto →</text><g transform="translate(0 -11)">
+<g stroke="#3776ab" stroke-width="2.5" stroke-linecap="round"><path class="sp" d="M410 66h20"/><path class="sp" style="animation-delay:-.4s" d="M402 82h26"/><path class="sp" style="animation-delay:-.75s" d="M412 98h16"/></g>
+<g class="tr"><rect x="440" y="52" width="72" height="56" rx="4" fill="#3776ab"/><path d="M516 68h24l16 20v20h-40z" fill="#e0a800" stroke="#e0a800" stroke-width="3" stroke-linejoin="round"/><path d="M523 73h14l11 14h-25z" fill="#ffffff"/><rect x="466" y="70" width="20" height="18" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M476 70v7" stroke="#fff" stroke-width="2"/></g>
+<g class="wh" style="transform-origin:460px 113px"><circle cx="460" cy="113" r="10" fill="#ffffff" stroke="#1f2328" stroke-width="3"/><path d="M455 113h10M460 108v10" stroke="#59636e" stroke-width="2"/></g><g class="wh" style="transform-origin:537px 113px"><circle cx="537" cy="113" r="10" fill="#ffffff" stroke="#1f2328" stroke-width="3"/><path d="M532 113h10M537 108v10" stroke="#59636e" stroke-width="2"/></g>
+<path class="road" d="M402 129H574" stroke="#59636e" stroke-width="3" stroke-dasharray="16 10"/></g>
+</svg>

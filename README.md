@@ -26,9 +26,26 @@ Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
 ### Projetos
 
-- **[PayGate](https://github.com/wallaceprince/gateway-pagamentos):** simulador de gateway de pagamentos em Python, com Pix, cartão, antifraude, webhooks e central de suporte. Não movimenta dinheiro real.
-- **[Comparativo de gateways](https://wallaceprince.github.io/estudos-e-trabalhos/comparativo-gateways/):** página interativa para entender cinco gateways do mercado.
-- **[LogFrete](https://github.com/wallaceprince/hello-world):** site de fretes e mudanças com cotação e pedido pelo WhatsApp.
+<a href="https://github.com/wallaceprince/gateway-pagamentos">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/paygate-dark.svg">
+    <img alt="PayGate: simulador de gateway de pagamentos em Python, com Pix, cartão, antifraude, webhooks e central de suporte. Não movimenta dinheiro real." width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/paygate.svg">
+  </picture>
+</a>
+
+<a href="https://wallaceprince.github.io/estudos-e-trabalhos/comparativo-gateways/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/comparativo-dark.svg">
+    <img alt="Comparativo de gateways: página interativa para entender cinco gateways do mercado." width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/comparativo.svg">
+  </picture>
+</a>
+
+<a href="https://github.com/wallaceprince/hello-world">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/logfrete-dark.svg">
+    <img alt="LogFrete: site de fretes e mudanças com cotação e pedido pelo WhatsApp." width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/projetos/logfrete.svg">
+  </picture>
+</a>
 
 ### Minhas contribuições
 
