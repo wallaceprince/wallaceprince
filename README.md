@@ -1,8 +1,23 @@
-## Olá, eu sou o Wallace!
+## Olá, eu sou o Wallace! Seja bem-vindo
 
 Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
-**Tecnologias:** JavaScript, HTML, CSS e Python
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/estatisticas-dark.svg">
+  <img alt="Meu GitHub em números" width="49%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/estatisticas.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/linguagens-dark.svg">
+  <img alt="Linguagens mais usadas" width="49%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/linguagens.svg">
+</picture>
+
+### Tecnologias
+
+<img alt="HTML, CSS, JavaScript, Python, Git e GitHub" src="https://skillicons.dev/icons?i=html,css,js,python,git,github">
+
+### Contato
+
+<a href="https://www.linkedin.com/in/wallace-ramos-9b2667432/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 
 ### Projetos
 
@@ -12,10 +27,7 @@ Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
 ### Minhas contribuições
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/pacman-contribution-graph.svg?game=pacman">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man percorrendo o meu gráfico de contribuições" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/pacman-contribution-graph.svg">
 </picture>
-
-
