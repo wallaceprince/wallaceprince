@@ -23,6 +23,8 @@ Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
   <a href="https://www.instagram.com/wl__dev"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
+**E-mail profissional:** [wallaceti.gestoes@gmail.com](mailto:wallaceti.gestoes@gmail.com)
+
 ### Projetos
 
 - **[PayGate](https://github.com/wallaceprince/gateway-pagamentos):** simulador de gateway de pagamentos em Python, com Pix, cartão, antifraude, webhooks e central de suporte. Não movimenta dinheiro real.
