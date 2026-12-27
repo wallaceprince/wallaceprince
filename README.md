@@ -1,4 +1,4 @@
-## Olá, eu sou o Wallace! Seja bem-vindo
+<img alt="Olá, mundo! Eu sou o Wallace" width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/intro.svg">
 
 Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
