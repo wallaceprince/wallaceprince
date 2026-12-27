@@ -17,7 +17,11 @@ Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
 ### Contato
 
-<a href="https://www.linkedin.com/in/wallace-ramos-9b2667432/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<p>
+  <a href="https://www.linkedin.com/in/wallace-ramos-9b2667432/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:wallaceti.gestoes@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.instagram.com/wl__dev"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+</p>
 
 ### Projetos
 
