@@ -1,6 +1,6 @@
-<img alt="Olá, mundo! Eu sou o Wallace" width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/intro.svg">
+<img alt="Olá, mundo! I’m Wallace" width="100%" src="https://raw.githubusercontent.com/wallaceprince/wallaceprince/main/assets/intro.svg?v=2">
 
-Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
+### Sou desenvolvedor web e estudante. Aqui ficam meus projetos e estudos.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wallaceprince/wallaceprince/pacman-output/estatisticas-dark.svg">
